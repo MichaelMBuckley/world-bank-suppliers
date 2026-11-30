@@ -100,3 +100,19 @@ Source data was cleansed, standardized, transformed, and modeled for independent
 - Fact and dimension table construction
 
 This project is an independent portfolio analysis and is not affiliated with, sponsored by, or endorsed by the World Bank Group.
+
+## SQL Implementation
+
+The SQL implementation is organized as a 22-script build and validation sequence covering the complete analytical pipeline.
+
+### Pipeline Stages
+
+1. **Raw Data & Profiling** — source validation, missing-value analysis, duplicate detection, and contract-grain investigation
+2. **Staging & Data Quality** — cleaned staging data, fiscal-period validation, and reusable data-quality logic
+3. **Dimensional Modeling** — supplier, commodity, country, date, and reporting-basis dimensions
+4. **Fact Table Construction** — contract-award fact table with surrogate keys and enforced dimensional relationships
+5. **Standardization** — supplier-country resolution, commodity reporting groups, and geographic classification
+6. **Model Validation** — source-to-model reconciliation, relationship integrity, and Power BI readiness checks
+7. **Analytical Validation** — investigation of contract-value concentration and report-level classification issues
+
+**[View the complete SQL implementation](03_SQL/)**
