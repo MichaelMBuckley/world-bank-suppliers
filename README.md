@@ -64,3 +64,39 @@ The reporting model supports analysis across:
 - Supplier geography
 - Fiscal-year trends
 - Data quality and source-data governance
+
+## Data Source & Methodology
+
+### Data Source
+
+- **Publisher:** World Bank Group
+- **Dataset:** [Corporate Procurement Contract Awards (DS00028)](https://financesone.worldbank.org/corporate-procurement-contract-awards/DS00028)
+- **Classification:** Public
+- **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+- **Source Dataset:** 4,799 records | 13 fields
+- **Data Through:** June 30, 2026
+- **Reporting Period:** FY2014–FY2026
+
+The source dataset contains corporate procurement contract awards executed by the World Bank Group under its Corporate Procurement Procedures.
+
+### Analytical Scope
+
+The business analysis uses contract awards of **$250,000 or greater** across FY2014–FY2026.
+
+Beginning in Q3 FY2025, the source reporting threshold changed from $250K to $100K. The analytical model maintains the $250K threshold across the full reporting period to preserve comparability over time.
+
+The complete source dataset is retained separately from the standardized analytical population for reconciliation and data-quality analysis.
+
+### Data Preparation
+
+Source data was cleansed, standardized, transformed, and modeled for independent analysis. The workflow includes:
+
+- Duplicate identification and removal
+- Supplier and country standardization
+- Commodity grouping
+- Fiscal-year derivation
+- Missing-value analysis
+- Source-to-model reconciliation
+- Fact and dimension table construction
+
+This project is an independent portfolio analysis and is not affiliated with, sponsored by, or endorsed by the World Bank Group.
