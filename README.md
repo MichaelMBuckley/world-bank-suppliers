@@ -5,7 +5,6 @@ End-to-end supplier procurement analytics using SQL Server, dimensional modeling
 ## Live Interactive Dashboard
 
 **[View the Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZGNiYWMxYzctYzVjNy00Mzg0LTliYjEtNzJiOWE3MTczYzRmIiwidCI6IjY1MTA0NDc2LTA4ZDUtNDg1YS1hNDkwLTBlMWE1NmQ3NzI4MiIsImMiOjZ9)**
-
 > Independent business intelligence portfolio project. Not affiliated with, sponsored by, or endorsed by the World Bank Group.
 
 ## Project Overview
@@ -61,7 +60,7 @@ The project follows a layered business intelligence workflow designed to separat
 ### Technology Stack
 
 - **SQL Server** — data ingestion, staging, cleansing, transformation, and validation
-- **Dimensional Modeling** — fact and dimension tables organized for analytical reporting
+- **Dimensional Modeling** — star schema comprising one contract-award fact table and five supporting dimensions
 - **Power Query** — final data preparation and integration within Power BI
 - **DAX** — centralized analytical measures and calculated logic
 - **Power BI** — semantic modeling, visualization, filtering, and interactive reporting
@@ -100,6 +99,11 @@ Beginning in Q3 FY2025, the source reporting threshold changed from $250K to $10
 
 The complete source dataset is retained separately from the standardized analytical population for reconciliation and data-quality analysis.
 
+Contract values represent awarded contract amounts,
+not actual expenditures. Supplier analysis evaluates
+participation, concentration, frequency, and lifecycle
+rather than contractual performance.
+
 ### Data Preparation
 
 Source data was cleansed, standardized, transformed, and modeled for independent analysis. The workflow includes:
@@ -112,7 +116,19 @@ Source data was cleansed, standardized, transformed, and modeled for independent
 - Source-to-model reconciliation
 - Fact and dimension table construction
 
-This project is an independent portfolio analysis and is not affiliated with, sponsored by, or endorsed by the World Bank Group.
+### Data Integrity & Validation
+
+| Validation Metric | Result |
+|---|---:|
+| Original Source Records | 4,799 |
+| Duplicate Records Removed | 1 |
+| Validated Source Records | 4,798 |
+| Total Disclosed Contract Value | $2,774,081,039.49 |
+| Financial Reconciliation Variance | $0.00 |
+| Records Missing Contract Amounts | 499 |
+| Fiscal-Period Mismatches | 78 (1.63%) |
+| Analytical Contract Awards | 3,584 |
+| Analytical Contract Value | $2,659,231,785.46 |
 
 ## SQL Implementation
 
@@ -128,4 +144,4 @@ The SQL implementation is organized as a 22-script build and validation sequence
 6. **Model Validation** — source-to-model reconciliation, relationship integrity, and Power BI readiness checks
 7. **Analytical Validation** — investigation of contract-value concentration and report-level classification issues
 
-**[View the complete SQL implementation
+**[View the complete SQL implementation](03_SQL/)**
