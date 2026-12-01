@@ -32,7 +32,7 @@ The analysis covers 3,584 contract awards of $250K or greater, representing $2.6
 
 The Power BI report contains six analytical and documentation pages:
 
-1. [Executive Overview](09_Screenshots/executive-overview.png)
+1. [Executive Summary](09_Screenshots/executive-summary.png)
 2. [Supplier Concentration & Lifecycle](09_Screenshots/supplier-concentration-and-lifecycle.png)
 3. [Contract Value & Distribution](09_Screenshots/contract-value-and-distribution.png)
 4. [Supplier Geographic Distribution](09_Screenshots/supplier-geographic-distribution.png)
