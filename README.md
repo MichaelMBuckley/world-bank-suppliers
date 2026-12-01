@@ -29,6 +29,19 @@ The analysis covers 3,584 contract awards of $250K or greater, representing $2.6
 
 *Click the dashboard image to open the live interactive Power BI report.*
 
+## Report Pages
+
+The Power BI report contains six analytical and documentation pages:
+
+1. [Executive Overview](09_Screenshots/executive-overview.png)
+2. [Supplier Concentration & Lifecycle](09_Screenshots/supplier-concentration-and-lifecycle.png)
+3. [Contract Value & Distribution](09_Screenshots/contract-value-and-distribution.png)
+4. [Supplier Geographic Distribution](09_Screenshots/supplier-geographic-distribution.png)
+5. [Data Quality & Governance](09_Screenshots/data-quality-and-governance.png)
+6. [About | Data Sources & Methodology](09_Screenshots/about.png)
+
+**[Explore the live interactive Power BI report](https://app.powerbi.com/view?r=eyJrIjoiZGNiYWMxYzctYzVjNy00Mzg0LTliYjEtNzJiOWE3MTczYzRmIiwidCI6IjY1MTA0NDc2LTA4ZDUtNDg1YS1hNDkwLTBlMWE1NmQ3NzI4MiIsImMiOjZ9)**
+
 ## Technical Architecture
 
 The project follows a layered business intelligence workflow designed to separate raw source data, transformation logic, analytical modeling, and presentation.
@@ -115,4 +128,4 @@ The SQL implementation is organized as a 22-script build and validation sequence
 6. **Model Validation** — source-to-model reconciliation, relationship integrity, and Power BI readiness checks
 7. **Analytical Validation** — investigation of contract-value concentration and report-level classification issues
 
-**[View the complete SQL implementation](03_SQL/)**
+**[View the complete SQL implementation
