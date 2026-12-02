@@ -57,6 +57,23 @@ The project follows a layered business intelligence workflow designed to separat
 ↓  
 **Interactive Power BI Reporting**
 
+### Power BI Semantic Model
+
+The semantic model implements a star schema consisting of
+one contract awards fact table, five supporting dimensions,
+a centralized measures table, and a disconnected supplier
+contract frequency bands table.
+
+![Power BI Semantic Model - Star Schema](07_Documentation/Star_Schema.png)
+
+#### DAX Measures
+
+The semantic model contains 31 documented DAX measures
+supporting financial analysis, supplier concentration,
+supplier lifecycle, time intelligence, and data governance.
+
+[View the complete DAX measure documentation](07_Documentation/DAX_Measures.md)
+
 ### Technology Stack
 
 - **SQL Server** — data ingestion, staging, cleansing, transformation, and validation
